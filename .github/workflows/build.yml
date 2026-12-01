@@ -1,0 +1,67 @@
+name: Build Xtream plugins
+
+concurrency:
+  group: "build-xtream"
+  cancel-in-progress: true
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "XtreamIPTV*/**"
+      - "build.gradle.kts"
+      - "settings.gradle.kts"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # local.properties was committed from a Windows PC and breaks CI
+      - name: Remove machine-specific local.properties
+        run: rm -f local.properties
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v2
+
+      - name: Build plugins
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon make
+
+      - name: Collect the new plugin files
+        run: |
+          for n in 2 3 4 5 6 7 8 9 10 11; do
+            f=$(find . -path './build' -prune -o -name "XtreamIPTV$n.cs3" -print | head -1)
+            test -f "$f" || { echo "XtreamIPTV$n.cs3 was not produced by the build"; exit 1; }
+            cp -f "$f" "build/XtreamIPTV$n.cs3"
+          done
+          ls -la build/XtreamIPTV*.cs3
+
+      - name: Commit and push built plugins
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          FILES=""
+          for n in 2 3 4 5 6 7 8 9 10 11; do FILES="$FILES build/XtreamIPTV$n.cs3"; done
+          git add $FILES
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit"
+          else
+            git commit -m "Build Xtream plugins [skip ci]"
+            git push
+          fi

@@ -1,81 +1,81 @@
 [
   {
-  "iconUrl": "https://aflaam.com/style/assets/images/logo.png",
-  "apiVersion": 1,
-  "repositoryUrl": "https://github.com/maleek18000/CSSD",
-  "fileSize": 14800,
-  "status": 1,
-  "language": "ar",
-  "authors": [
-    "Abodabodd"
-  ],
-  "tvTypes": [
-    "TvSeries",
-    "Movie"
-  ],
-  "version": 1,
-  "internalName": "Aflaam",
-  "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Aflaam.cs3",
-  "name": "Aflaam"
-},
-{
-  "iconUrl": "https://fitnur.com/uploads/avatars/c5ae8dadf88bcea9549657ec451a1563.jpg",
-  "apiVersion": 1,
-  "repositoryUrl": "https://github.com/maleek18000/CSSD",
-  "fileSize": 11500,
-  "status": 1,
-  "language": "ar",
-  "authors": [
-    "Abodabodd"
-  ],
-  "tvTypes": [
-    "TvSeries",
-    "Movie"
-  ],
-  "version": 1,
-  "internalName": "Alooytv",
-  "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Alooytv.cs3",
-  "name": "Alooytv"
-},
-{
-  "iconUrl": "https://cdn.wccftech.com/wp-content/uploads/2018/01/Youtube-music.png",
-  "apiVersion": 1,
-  "repositoryUrl": "https://github.com/maleek18000/CSSD",
-  "fileSize": 18100,
-  "status": 1,
-  "language": "ar",
-  "authors": [
-    "Abodabodd"
-  ],
-  "tvTypes": [
-    "TvSeries",
-    "Movie"
-  ],
-  "version": 1,
-  "internalName": "Shahidwbas",
-  "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Shahidwbas.cs3",
-  "name": "Shahidwbas"
-},
-{
-  "iconUrl": "https://www.stardima.com/favicon.ico",
-  "apiVersion": 1,
-  "repositoryUrl": "https://github.com/maleek18000/CSSD",
-  "fileSize": 28088,
-  "status": 1,
-  "language": "ar",
-  "authors": [
-    "Abodabodd"
-  ],
-  "tvTypes": [
-    "TvSeries",
-    "Movie",
-    "Anime"
-  ],
-  "version": 1,
-  "internalName": "Stardima",
-  "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Stardima.cs3",
-  "name": "Stardima"
-},
+    "iconUrl": "https://aflaam.com/style/assets/images/logo.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 14800,
+    "status": 1,
+    "language": "ar",
+    "authors": [
+      "Abodabodd"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "Aflaam",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Aflaam.cs3",
+    "name": "Aflaam"
+  },
+  {
+    "iconUrl": "https://fitnur.com/uploads/avatars/c5ae8dadf88bcea9549657ec451a1563.jpg",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 11500,
+    "status": 1,
+    "language": "ar",
+    "authors": [
+      "Abodabodd"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "Alooytv",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Alooytv.cs3",
+    "name": "Alooytv"
+  },
+  {
+    "iconUrl": "https://cdn.wccftech.com/wp-content/uploads/2018/01/Youtube-music.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 18100,
+    "status": 1,
+    "language": "ar",
+    "authors": [
+      "Abodabodd"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "Shahidwbas",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Shahidwbas.cs3",
+    "name": "Shahidwbas"
+  },
+  {
+    "iconUrl": "https://www.stardima.com/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 28088,
+    "status": 1,
+    "language": "ar",
+    "authors": [
+      "Abodabodd"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "Stardima",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Stardima.cs3",
+    "name": "Stardima"
+  },
   {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Lci-tXtOtWaHcEp9An7bqIkXs4yzH7EcfA&s",
     "apiVersion": 1,
@@ -136,7 +136,7 @@
     "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Anime4up.cs3",
     "name": "Anime4up"
   },
-    {
+  {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNGolDYucryXGa3PI72DhhJHaL3y6NkWT7MjSFvPKG1A&s=10",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/maleek18000/CSSD",
@@ -155,7 +155,7 @@
     "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Ohatv.cs3",
     "name": "Ohatv"
   },
-    {
+  {
     "iconUrl": "https://www.dima-toon.com/wp-content/uploads/2025/10/DimaToonlogo11.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/maleek18000/CSSD",
@@ -174,7 +174,7 @@
     "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/dima-toon.cs3",
     "name": "Dima toon"
   },
-        {
+  {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ10TEG3tTtkEF9_g3IslEP3xs0wx9EVhBs7b_H5M1gpg&s=10",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/maleek18000/CSSD",
@@ -193,7 +193,7 @@
     "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/TukTukcima.cs3",
     "name": "Tuktukcima"
   },
-        {
+  {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP-AxQJRe4rlDqMAJMNUoAJ-e-MAH1Vy8h16nOmXvVWQ&s=10",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/maleek18000/CSSD",
@@ -212,7 +212,7 @@
     "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Cimawbas.cs3",
     "name": "Cimawbas"
   },
-    {
+  {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF607wnarFL8Ob8KLPahUPJzcLjbtg1pEH0A&s",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/maleek18000/CSSD",
@@ -382,8 +382,8 @@
       "Abodabodd"
     ],
     "tvTypes": [
-    "Movie",
-    "tvTypes"
+      "Movie",
+      "tvTypes"
     ],
     "version": 2,
     "internalName": "LodyNet",
@@ -401,8 +401,8 @@
       "Abodabodd"
     ],
     "tvTypes": [
-    "Movie",
-    "tvTypes"
+      "Movie",
+      "tvTypes"
     ],
     "version": 1,
     "internalName": "WeCima",
@@ -420,8 +420,8 @@
       "Abodabodd"
     ],
     "tvTypes": [
-    "Movie",
-    "tvTypes"
+      "Movie",
+      "tvTypes"
     ],
     "version": 1,
     "internalName": "TopCinema",
@@ -439,9 +439,9 @@
       "Abodabodd"
     ],
     "tvTypes": [
-    "Movie",
-    "Others",
-    "live"
+      "Movie",
+      "Others",
+      "live"
     ],
     "version": 2,
     "internalName": "FullMatchShows",
@@ -459,7 +459,7 @@
       "Abodabodd"
     ],
     "tvTypes": [
-    "Anime"
+      "Anime"
     ],
     "version": 1,
     "internalName": "Brstej",
@@ -477,7 +477,7 @@
       "Abodabodd"
     ],
     "tvTypes": [
-    "Anime"
+      "Anime"
     ],
     "version": 3,
     "internalName": "AnimeWitcher",
@@ -495,10 +495,10 @@
       "Abodabodd"
     ],
     "tvTypes": [
-    "Movie",
-    "TvSeries",
-    "Anime",
-    "AsianDrama"
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
     ],
     "version": 1,
     "internalName": "Egydead",
@@ -516,10 +516,10 @@
       "Abodabodd"
     ],
     "tvTypes": [
-    "Movie",
-    "TvSeries",
-    "Anime",
-    "AsianDrama"
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
     ],
     "version": 1,
     "internalName": "Mycima",
@@ -537,10 +537,10 @@
       "Abodabodd"
     ],
     "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "AsianDrama"
-        ],
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
     "version": 3,
     "internalName": "Asia2tv 2",
     "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Aia2tv%202.cs3",
@@ -557,10 +557,10 @@
       "Abodabodd"
     ],
     "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "AsianDrama"
-        ],
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
     "version": 3,
     "internalName": "Asia2tv",
     "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Aia2tv.cs3",
@@ -661,7 +661,7 @@
     "internalName": "Witanime",
     "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Witanime.cs3",
     "name": "Witanime"
-  },  
+  },
   {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Ig85ZYdRsjDw--peeI2RsBqOWmvnmvKKsT4UONdPMQ&s=10",
     "apiVersion": 1,
@@ -680,7 +680,7 @@
     "internalName": "Shahid4u",
     "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Shahid4u.cs3",
     "name": "Shahid4u"
-  },  
+  },
   {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1z-0NYyzyEiFs4q7X9c8SSBR6kJtVl7f7A&s",
     "apiVersion": 1,
@@ -801,40 +801,48 @@
     "name": "Arabp"
   },
   {
-  "iconUrl": "https://www.arabp2p.net/favicon.ico",
-  "apiVersion": 1,
-  "repositoryUrl": "https://github.com/maleek18000/CSSD",
-  "fileSize": 53248,
-  "status": 1,
-  "language": "ar",
-  "authors": ["Abodabodd"],
-  "tvTypes": ["TvSeries", "Movie", "Anime", "AnimeMovie", "OVA"],
-  "version": 1,
-  "internalName": "Arabp2",
-  "description": "Arabp2 - Fast rewrite of Arabp for arabp2p.net. Loads episode lists from HTML detail pages instead of downloading .torrent files in load(), so shows with multiple quality variants load ~5x faster. Each quality variant appears as its own season.",
-  "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Arabp2.cs3",
-  "name": "Arabp2"
+    "iconUrl": "https://www.arabp2p.net/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 53248,
+    "status": 1,
+    "language": "ar",
+    "authors": [
+      "Abodabodd"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 1,
+    "internalName": "Arabp2",
+    "description": "Arabp2 - Fast rewrite of Arabp for arabp2p.net. Loads episode lists from HTML detail pages instead of downloading .torrent files in load(), so shows with multiple quality variants load ~5x faster. Each quality variant appears as its own season.",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Arabp2.cs3",
+    "name": "Arabp2"
   },
   {
-  "iconUrl": "https://arab-torrents.com/favicon.ico",
-  "apiVersion": 1,
-  "repositoryUrl": "https://github.com/maleek18000/CSSD",
-  "fileSize": 27000,
-  "status": 1,
-  "language": "ar",
-  "authors": [
-    "maleek18000"
-  ],
-  "tvTypes": [
-    "Anime",
-    "TvSeries",
-    "Movie"
-  ],
-  "version": 1,
-  "internalName": "ArabMagnet",
-  "description": "Arabic dubbed anime from arab-torrents.com. Supports TorrServe for direct streaming or magnet link playback.",
-  "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Arabmagnet.cs3",
-  "name": "ArabMagnet"
+    "iconUrl": "https://arab-torrents.com/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 27000,
+    "status": 1,
+    "language": "ar",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Anime",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "ArabMagnet",
+    "description": "Arabic dubbed anime from arab-torrents.com. Supports TorrServe for direct streaming or magnet link playback.",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/Arabmagnet.cs3",
+    "name": "ArabMagnet"
   },
   {
     "iconUrl": "https://www.anime-day.com/favicon.ico",
@@ -905,41 +913,257 @@
     "name": "StremioProvider"
   },
   {
-  "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
-  "apiVersion": 1,
-  "repositoryUrl": "https://github.com/maleek18000/CSSD",
-  "fileSize": 25000,
-  "status": 1,
-  "language": "en",
-  "authors": ["maleek18000"],
-  "tvTypes": ["Live", "Movie", "TvSeries"],
-  "version": 1,
-  "internalName": "XtreamIPTV",
-  "description": "Xtream Codes IPTV - Live TV, Movies & Series",
-  "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV.cs3",
-  "name": "Xtream IPTV"
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV",
+    "description": "Xtream Codes IPTV - Live TV, Movies & Series",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV.cs3",
+    "name": "Xtream IPTV"
   },
   {
-  "iconUrl": "https://arabicsource.net/img/logo.png",
-  "apiVersion": 1,
-  "repositoryUrl": "https://github.com/maleek18000/CSSD",
-  "fileSize": 40000,
-  "status": 1,
-  "language": "ar",
-  "authors": [
-    "Armano"
-  ],
-  "tvTypes": [
-    "Movie",
-    "TvSeries",
-    "Anime",
-    "AnimeMovie",
-    "OVA"
-  ],
-  "version": 1,
-  "internalName": "ArabicSource",
-  "description": "المصدر العربي - Arabic torrent tracker with movies, series, anime & documentaries",
-  "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/ArabicSource.cs3",
-  "name": "المصدر العربي"
- } 
+    "iconUrl": "https://arabicsource.net/img/logo.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 40000,
+    "status": 1,
+    "language": "ar",
+    "authors": [
+      "Armano"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 1,
+    "internalName": "ArabicSource",
+    "description": "المصدر العربي - Arabic torrent tracker with movies, series, anime & documentaries",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/ArabicSource.cs3",
+    "name": "المصدر العربي"
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV2",
+    "description": "Xtream Codes IPTV - account 2 (Live TV, Movies & Series)",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV2.cs3",
+    "name": "Xtream IPTV 2"
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV3",
+    "description": "Xtream Codes IPTV - account 3 (Live TV, Movies & Series)",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV3.cs3",
+    "name": "Xtream IPTV 3"
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV4",
+    "description": "Xtream Codes IPTV - account 4 (Live TV, Movies & Series)",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV4.cs3",
+    "name": "Xtream IPTV 4"
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV5",
+    "description": "Xtream Codes IPTV - account 5 (Live TV, Movies & Series)",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV5.cs3",
+    "name": "Xtream IPTV 5"
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV6",
+    "description": "Xtream Codes IPTV - account 6 (Live TV, Movies & Series)",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV6.cs3",
+    "name": "Xtream IPTV 6"
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV7",
+    "description": "Xtream Codes IPTV - account 7 (Live TV, Movies & Series)",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV7.cs3",
+    "name": "Xtream IPTV 7"
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV8",
+    "description": "Xtream Codes IPTV - account 8 (Live TV, Movies & Series)",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV8.cs3",
+    "name": "Xtream IPTV 8"
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV9",
+    "description": "Xtream Codes IPTV - account 9 (Live TV, Movies & Series)",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV9.cs3",
+    "name": "Xtream IPTV 9"
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV10",
+    "description": "Xtream Codes IPTV - account 10 (Live TV, Movies & Series)",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV10.cs3",
+    "name": "Xtream IPTV 10"
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/IPTV_logo.svg/512px-IPTV_logo.svg.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/maleek18000/CSSD",
+    "fileSize": 25000,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "maleek18000"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTV11",
+    "description": "Xtream Codes IPTV - account 11 (Live TV, Movies & Series)",
+    "url": "https://github.com/maleek18000/CSSD/raw/refs/heads/main/build/XtreamIPTV11.cs3",
+    "name": "Xtream IPTV 11"
+  }
 ]

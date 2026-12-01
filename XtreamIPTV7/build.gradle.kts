@@ -2,7 +2,7 @@ version = 2
 
 cloudstream {
     // Description of the plugin
-    description = "Watch Live TV, Movies & Series from your Xtream Codes IPTV provider directly in CloudStream. Supports Live channels (HLS/MPEG-TS), VOD movies, and full series with episodes."
+    description = "Xtream Codes IPTV account 7: Live TV, Movies & Series. Set its address in Settings > Providers > Site addresses (clone site)."
     // Authors
     authors = listOf("XtreamIPTV")
     // Language
