@@ -34,15 +34,17 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Fix Windows line endings
+        run: |
+          sed -i 's/\r$//' gradlew gradle/wrapper/gradle-wrapper.properties
+          chmod +x gradlew
 
       - name: Build plugins
         run: |
-          # gradlew was committed from Windows with CRLF endings - fix it for Linux
-          sed -i 's/\r$//' gradlew gradle/wrapper/gradle-wrapper.properties
-          chmod +x gradlew
-          ./gradlew --no-daemon make --stacktrace
+          # GitHub runners have the Android SDK preinstalled
+          export ANDROID_HOME="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          set -o pipefail
+          ./gradlew --no-daemon make --stacktrace 2>&1 | tee gradle-output.txt
 
       - name: Collect the new plugin files
         run: |
@@ -70,5 +72,25 @@ jobs:
             echo "Nothing new to commit"
           else
             git commit -m "Build Xtream plugins [skip ci]"
+            git push
+          fi
+
+      - name: Save error log to repo (for debugging)
+        if: failure()
+        run: |
+          {
+            echo "ANDROID_HOME=$ANDROID_HOME"
+            echo "--- SDK dir ---"
+            ls /usr/local/lib/android/sdk 2>/dev/null || echo "no preinstalled sdk"
+            echo "--- gradle output (last part) ---"
+            tail -c 20000 gradle-output.txt 2>/dev/null || echo "(gradle never started - failure was before the build step)"
+          } > build-log.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add build-log.txt
+          if git diff --cached --quiet; then
+            echo "nothing to save"
+          else
+            git commit -m "build log for debugging [skip ci]"
             git push
           fi
