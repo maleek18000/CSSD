@@ -25,7 +25,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # local.properties was committed from a Windows PC and breaks CI
       - name: Remove machine-specific local.properties
         run: rm -f local.properties
 
@@ -40,15 +39,23 @@ jobs:
 
       - name: Build plugins
         run: |
+          # gradlew was committed from Windows with CRLF endings - fix it for Linux
+          sed -i 's/\r$//' gradlew gradle/wrapper/gradle-wrapper.properties
           chmod +x gradlew
-          ./gradlew --no-daemon make
+          ./gradlew --no-daemon make --stacktrace
 
       - name: Collect the new plugin files
         run: |
+          mkdir -p build
           for n in 2 3 4 5 6 7 8 9 10 11; do
-            f=$(find . -path './build' -prune -o -name "XtreamIPTV$n.cs3" -print | head -1)
-            test -f "$f" || { echo "XtreamIPTV$n.cs3 was not produced by the build"; exit 1; }
-            cp -f "$f" "build/XtreamIPTV$n.cs3"
+            f=$(find . -name "XtreamIPTV$n.cs3" -not -path "./.git/*" 2>/dev/null | head -1)
+            if [ -z "$f" ]; then
+              echo "XtreamIPTV$n.cs3 was not produced by the build"
+              exit 1
+            fi
+            if [ "$f" != "build/XtreamIPTV$n.cs3" ]; then
+              cp -f "$f" "build/XtreamIPTV$n.cs3"
+            fi
           done
           ls -la build/XtreamIPTV*.cs3
 
